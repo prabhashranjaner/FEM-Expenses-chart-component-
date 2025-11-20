@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+:root {
+  --col-orange: hsl(10, 79%, 65%);
+  --col-blue: hsl(186, 34%, 65%);
+  --col-brown: hsl(25, 47%, 15%);
+  --col-lightbrown: hsl(28, 10%, 53%);
+  --col-light: hsl(26, 66%, 93%);
+}
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  background-color: var(--col-light);
+  color: var(--col-brown);
+}
